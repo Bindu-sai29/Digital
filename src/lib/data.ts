@@ -1,5 +1,6 @@
 import placeholderImages from './placeholder-images.json';
 
+// --- Interface Definitions (Existing content) ---
 export interface Artist {
   id: string;
   name: string;
@@ -173,8 +174,8 @@ export interface ImageRecord {
   imageHint: string;
 }
 
+// --- Mock Data (Existing content) ---
 export const images: ImageRecord[] = placeholderImages.placeholderImages;
-
 export const users: User[] = [
   {
     id: 'user-123',
@@ -468,7 +469,7 @@ export const artworks: Artwork[] = [
        { id: 'bid-5', artworkId: 'art-9', userId: 'user-456', userName: 'Alex', userAvatarId: '1005', amount: 550, timestamp: new Date(Date.now() - 3 * 60 * 60 * 1000).toISOString() }
     ]
   },
-   {
+    {
     id: 'art-10',
     title: 'Silicon Sunrise',
     artistId: 'artist-2',
@@ -544,7 +545,7 @@ export const artworks: Artwork[] = [
     currentBid: 1350,
     auctionEndDate: new Date(Date.now() + 10 * 24 * 60 * 60 * 1000).toISOString(),
     bids: [
-        { id: 'bid-6', artworkId: 'art-17', userId: 'user-789', userName: 'Jordan', userAvatarId: '1005', amount: 1350, timestamp: new Date(Date.now() - 1 * 60 * 60 * 1000).toISOString() }
+         { id: 'bid-6', artworkId: 'art-17', userId: 'user-789', userName: 'Jordan', userAvatarId: '1005', amount: 1350, timestamp: new Date(Date.now() - 1 * 60 * 60 * 1000).toISOString() }
     ]
   },
   {
@@ -756,12 +757,24 @@ export const artworks: Artwork[] = [
   },
 ];
 
+// --- Utility Functions (Corrected and New) ---
+
 export function getAllArtists(): Artist[] {
   return artists;
 }
 
 export function getArtistById(id: string): Artist | undefined {
   return artists.find(artist => artist.id === id);
+}
+
+/**
+ * Fixes the build error by exporting the required function.
+ * Retrieves all artworks by a specific artist ID.
+ * @param artistId The ID of the artist.
+ * @returns An array of Artwork objects by that artist.
+ */
+export function getArtworksByArtist(artistId: string): Artwork[] {
+  return artworks.filter(artwork => artwork.artistId === artistId);
 }
 
 export function getArtworkById(id: string): Artwork | undefined {
