@@ -1,0 +1,3 @@
+- [x] Update CSS variables in globals.css for warm, earthy theme
+- [x] Change homepage gradient in page.tsx from blue/purple to warm tones
+- [x] Ensure all functions remain the same

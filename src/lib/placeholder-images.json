@@ -1,0 +1,322 @@
+{
+  "placeholderImages": [
+    {
+      "id": "10",
+      "description": "Artist Elena Petrova",
+      "imageUrl": "https://picsum.photos/seed/10/100/100",
+      "imageHint": "warm-toned woman portrait with autumn colors"
+    },
+    {
+      "id": "20",
+      "description": "Artist Kenji Tanaka",
+      "imageUrl": "https://picsum.photos/seed/20/100/100",
+      "imageHint": "earthy man portrait with warm lighting"
+    },
+    {
+      "id": "30",
+      "description": "Artist Maria Garcia",
+      "imageUrl": "https://picsum.photos/seed/30/100/100",
+      "imageHint": "warm smiling woman with golden tones"
+    },
+    {
+      "id": "1005",
+      "description": "Guest user avatar",
+      "imageUrl": "https://picsum.photos/seed/1005/100/100",
+      "imageHint": "warm abstract shape with earthy tones"
+    },
+    {
+      "id": "1025",
+      "description": "Artist user avatar",
+      "imageUrl": "https://picsum.photos/seed/1025/100/100",
+      "imageHint": "artist painting with warm palette"
+    },
+    {
+      "id": "1015",
+      "description": "Buyer user avatar",
+      "imageUrl": "https://picsum.photos/seed/1015/100/100",
+      "imageHint": "person shopping with autumn ambiance"
+    },
+    {
+      "id": "101",
+      "description": "Artwork Chromatic Pulse",
+      "imageUrl": "https://picsum.photos/seed/101/600/800",
+      "imageHint": "warm abstract art with earthy colors"
+    },
+    {
+      "id": "102",
+      "description": "Artwork The Whispering City",
+      "imageUrl": "https://picsum.photos/seed/102/800/600",
+      "imageHint": "surreal city with warm golden hour lighting"
+    },
+    {
+      "id": "103",
+      "description": "Artwork Serenity in Crimson",
+      "imageUrl": "https://picsum.photos/seed/103/600/800",
+      "imageHint": "woman portrait with warm crimson tones"
+    },
+    {
+      "id": "104",
+      "description": "Artwork Emerald Valley",
+      "imageUrl": "https://picsum.photos/seed/104/800/600",
+      "imageHint": "lush valley landscape with autumn hues"
+    },
+    {
+      "id": "105",
+      "description": "Artwork Digital Dreamscape",
+      "imageUrl": "https://picsum.photos/seed/105/800/600",
+      "imageHint": "digital art with warm sunset palette"
+    },
+    {
+      "id": "106",
+      "description": "Artwork The Scholar",
+      "imageUrl": "https://picsum.photos/seed/106/600/800",
+      "imageHint": "wise old man with warm lighting"
+    },
+    {
+      "id": "107",
+      "description": "Artwork Oceanic Flow",
+      "imageUrl": "https://picsum.photos/seed/107/800/600",
+      "imageHint": "flowing water with warm golden reflections"
+    },
+    {
+      "id": "108",
+      "description": "Artwork The Clockwork Forest",
+      "imageUrl": "https://picsum.photos/seed/108/800/600",
+      "imageHint": "enchanted forest with warm autumn foliage"
+    },
+    {
+      "id": "109",
+      "description": "Artwork Ephemeral Gaze",
+      "imageUrl": "https://picsum.photos/seed/109/600/800",
+      "imageHint": "mysterious woman face with warm tones"
+    },
+    {
+      "id": "110",
+      "description": "Artwork Silicon Sunrise",
+      "imageUrl": "https://picsum.photos/seed/110/800/600",
+      "imageHint": "digital landscape with warm sunrise colors"
+    },
+    {
+      "id": "111",
+      "description": "Artwork Rhapsody in Blue",
+      "imageUrl": "https://picsum.photos/seed/111/600/800",
+      "imageHint": "abstract art with warm blue and gold tones"
+    },
+    {
+      "id": "112",
+      "description": "Artwork The Wanderer",
+      "imageUrl": "https://picsum.photos/seed/112/800/600",
+      "imageHint": "solitary figure in warm desert landscape"
+    },
+    {
+      "id": "113",
+      "description": "Artwork Metropolis in Motion",
+      "imageUrl": "https://picsum.photos/seed/113/600/800",
+      "imageHint": "urban scene with warm evening lights"
+    },
+    {
+      "id": "114",
+      "description": "Artwork The Glimmering Shore",
+      "imageUrl": "https://picsum.photos/seed/114/800/600",
+      "imageHint": "beach at golden hour with warm sunset"
+    },
+    {
+      "id": "115",
+      "description": "Artwork Cybernetic Bloom",
+      "imageUrl": "https://picsum.photos/seed/115/600/800",
+      "imageHint": "digital flower with warm organic tones"
+    },
+    {
+      "id": "116",
+      "description": "Artwork The Jester's Tears",
+      "imageUrl": "https://picsum.photos/seed/116/600/800",
+      "imageHint": "melancholic clown with warm lighting"
+    },
+    {
+      "id": "117",
+      "description": "Artwork Gravity's Rainbow",
+      "imageUrl": "https://picsum.photos/seed/117/800/600",
+      "imageHint": "surreal rainbow with warm earthy colors"
+    },
+    {
+      "id": "118",
+      "description": "Artwork Whispers of the Wind",
+      "imageUrl": "https://picsum.photos/seed/118/800/600",
+      "imageHint": "abstract wind patterns with warm tones"
+    },
+    {
+      "id": "119",
+      "description": "Artwork Neural Nexus",
+      "imageUrl": "https://picsum.photos/seed/119/600/800",
+      "imageHint": "digital network with warm glowing connections"
+    },
+    {
+      "id": "120",
+      "description": "Artwork Echoes of a Dream",
+      "imageUrl": "https://picsum.photos/seed/120/800/600",
+      "imageHint": "dreamy scene with warm nostalgic colors"
+    },
+    {
+      "id": "40",
+      "description": "Artist Pablo Picasso",
+      "imageUrl": "https://picsum.photos/seed/40/100/100",
+      "imageHint": "warm-toned man portrait with artistic flair"
+    },
+    {
+      "id": "50",
+      "description": "Artist Frida Kahlo",
+      "imageUrl": "https://picsum.photos/seed/50/100/100",
+      "imageHint": "warm woman portrait with vibrant colors"
+    },
+    {
+      "id": "60",
+      "description": "Artist Vincent van Gogh",
+      "imageUrl": "https://picsum.photos/seed/60/100/100",
+      "imageHint": "earthy man portrait with warm expression"
+    },
+    {
+      "id": "70",
+      "description": "Artist Leonardo da Vinci",
+      "imageUrl": "https://picsum.photos/seed/70/100/100",
+      "imageHint": "wise man portrait with warm Renaissance tones"
+    },
+    {
+      "id": "80",
+      "description": "Artist Georgia O'Keeffe",
+      "imageUrl": "https://picsum.photos/seed/80/100/100",
+      "imageHint": "warm woman portrait with natural elegance"
+    },
+    {
+      "id": "90",
+      "description": "Artist Banksy",
+      "imageUrl": "https://picsum.photos/seed/90/100/100",
+      "imageHint": "mysterious figure with warm urban tones"
+    },
+    {
+      "id": "100",
+      "description": "Artist Yayoi Kusama",
+      "imageUrl": "https://picsum.photos/seed/100/100/100",
+      "imageHint": "warm woman portrait with artistic energy"
+    },
+    {
+      "id": "121",
+      "description": "Artwork Guernica by Pablo Picasso",
+      "imageUrl": "https://picsum.photos/seed/121/800/600",
+      "imageHint": "warm cubist painting with earthy tones"
+    },
+    {
+      "id": "122",
+      "description": "Artwork The Two Fridas by Frida Kahlo",
+      "imageUrl": "https://picsum.photos/seed/122/600/800",
+      "imageHint": "double portrait with warm vibrant colors"
+    },
+    {
+      "id": "123",
+      "description": "Artwork Starry Night by Vincent van Gogh",
+      "imageUrl": "https://picsum.photos/seed/123/800/600",
+      "imageHint": "night sky painting with warm swirling blues"
+    },
+    {
+      "id": "124",
+      "description": "Artwork Mona Lisa by Leonardo da Vinci",
+      "imageUrl": "https://picsum.photos/seed/124/600/800",
+      "imageHint": "famous portrait with warm Renaissance lighting"
+    },
+    {
+      "id": "125",
+      "description": "Artwork Red Poppy by Georgia O'Keeffe",
+      "imageUrl": "https://picsum.photos/seed/125/600/800",
+      "imageHint": "flower painting with warm natural tones"
+    },
+    {
+      "id": "126",
+      "description": "Artwork Girl with Balloon by Banksy",
+      "imageUrl": "https://picsum.photos/seed/126/600/800",
+      "imageHint": "street art with warm urban ambiance"
+    },
+    {
+      "id": "127",
+      "description": "Artwork Pumpkin by Yayoi Kusama",
+      "imageUrl": "https://picsum.photos/seed/127/600/800",
+      "imageHint": "polka dot sculpture with warm autumn colors"
+    },
+    {
+      "id": "128",
+      "description": "Artwork Les Demoiselles d'Avignon by Pablo Picasso",
+      "imageUrl": "https://picsum.photos/seed/128/800/600",
+      "imageHint": "cubist figures with warm artistic tones"
+    },
+    {
+      "id": "129",
+      "description": "Artwork The Persistence of Memory by Salvador Dalí",
+      "imageUrl": "https://picsum.photos/seed/129/800/600",
+      "imageHint": "melting clocks with warm surreal colors"
+    },
+    {
+      "id": "130",
+      "description": "Artwork The Great Wave off Kanagawa by Hokusai",
+      "imageUrl": "https://picsum.photos/seed/130/800/600",
+      "imageHint": "japanese wave with warm oceanic tones"
+    },
+    {
+      "id": "131",
+      "description": "Artwork The Weeping Woman by Pablo Picasso",
+      "imageUrl": "https://picsum.photos/seed/131/600/800",
+      "imageHint": "crying woman portrait with warm emotional tones"
+    },
+    {
+      "id": "132",
+      "description": "Artwork Self-Portrait with Thorn Necklace and Hummingbird by Frida Kahlo",
+      "imageUrl": "https://picsum.photos/seed/132/600/800",
+      "imageHint": "self portrait with warm vibrant colors"
+    },
+    {
+      "id": "133",
+      "description": "Artwork Sunflowers by Vincent van Gogh",
+      "imageUrl": "https://picsum.photos/seed/133/600/800",
+      "imageHint": "yellow sunflowers with warm golden hues"
+    },
+    {
+      "id": "134",
+      "description": "Artwork The Last Supper by Leonardo da Vinci",
+      "imageUrl": "https://picsum.photos/seed/134/800/600",
+      "imageHint": "jesus and apostles with warm Renaissance lighting"
+    },
+    {
+      "id": "135",
+      "description": "Artwork Black Iris by Georgia O'Keeffe",
+      "imageUrl": "https://picsum.photos/seed/135/600/800",
+      "imageHint": "black flower closeup with warm natural tones"
+    },
+    {
+      "id": "136",
+      "description": "Artwork Flower Thrower by Banksy",
+      "imageUrl": "https://picsum.photos/seed/136/600/800",
+      "imageHint": "masked protester flowers with warm urban tones"
+    },
+    {
+      "id": "137",
+      "description": "Artwork Infinity Mirrored Room by Yayoi Kusama",
+      "imageUrl": "https://picsum.photos/seed/137/800/600",
+      "imageHint": "mirrored room lights with warm glowing ambiance"
+    },
+    {
+      "id": "138",
+      "description": "Artwork Blue Period Portrait by Pablo Picasso",
+      "imageUrl": "https://picsum.photos/seed/138/600/800",
+      "imageHint": "blue toned portrait with warm artistic depth"
+    },
+    {
+      "id": "139",
+      "description": "Artwork The Broken Column by Frida Kahlo",
+      "imageUrl": "https://picsum.photos/seed/139/600/800",
+      "imageHint": "broken column body with warm emotional tones"
+    },
+    {
+      "id": "140",
+      "description": "Artwork Café Terrace at Night by Vincent van Gogh",
+      "imageUrl": "https://picsum.photos/seed/140/800/600",
+      "imageHint": "night café exterior with warm evening lights"
+    }
+  ]
+}
